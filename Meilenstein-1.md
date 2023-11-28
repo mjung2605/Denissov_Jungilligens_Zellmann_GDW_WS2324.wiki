@@ -1,0 +1,38 @@
+## Herleitung Projektidee
+
+### Problemszenario
+Tim ist in seinem Freundeskreis bekannt dafür, auf privaten Studentenpartys die Musik aufzulegen und für Stimmung zu sorgen. Da die Gäste auf diesen Partys immer unterschiedlich sind und Tim auch nicht alle Präferenzen kennt, fällt es ihm oft schwer abzuschätzen, welche Musik und welches Genre auf der aktuellen Party am besten ankommt. Einzelnen Musikwünschen möchte er gerne nachgehen, aber er kennt die Lieder manchmal nicht und weiß nicht, ob sie zu der aktuellen Stimmung auf der Party passen würden. Tim hätte gerne eine Möglichkeit, eine Übersicht darüber zu bekommen, welche Art von Musik sich von den anwesenden Gästen gewünscht wird. Außerdem wüsste er gerne, ob ein einzelnes gewünschtes Lied zu der aktuellen Musik/Stimmung passt. Die einzelnen Anfragen und die darauffolgende eigene Recherche nehmen viel Zeit in Anspruch, die Tim lieber damit verbringen würde, seine DJ-Skills auf die Probe zu stellen und die Party zu genießen.
+
+### Projektidee
+Das Projekt umfasst eine Web-Applikation, die unterstützend auf privaten Partys eingesetzt werden kann, um die Musikwünsche der Gäste zu sammeln und zu sortieren. Gäste können sich hier über einen gängigen Streaming-Dienst einloggen, gewünschte Lieder hinzufügen sowie die anderen bisher eingereichten Lieder sehen und ihre Stimme abgeben. Einreichen bzw. abstimmen kann man außerdem auch (für) einzelne Interpreten. Der Musikverantwortliche der Party (folglich als DJ bezeichnet) bekommt dann eine prozentuale Übersicht über die (meist-)gewünschten Lieder sowie eine generierte Playlist, die die Lieder nach ihrem Energielevel sortiert wiedergibt, um Übergänge zwischen den Liedern möglichst nahtlos zu gestalten.
+
+Bei z.B. zu wenigen Einreichungen kann die Playlist auch nach Wunsch mit dem Spotify-internen "enhance"-Feature, welches Playlists analysiert und weitere passende Songs hinzufügt, erweitert werden.
+
+Die Anzahl an Stimmen pro Nutzer ist auf eine pro Song/Interpret limitiert, aber es kann für beliebig viele Songs abgestimmt werden. Dies vermeidet Spam-Voting aber ermöglicht den Nutzern dennoch, für alle gewünschten Songs abzustimmen, damit die generierte Playlist die Wünsche möglichst realitätsgetreu darstellt.
+
+Die Auswertung, aus der eine Playlist generiert wird, findet Song-basiert statt. Wird sich aber ein Interpret gewünscht, also etwas, was nicht direkt als Item der Playlist hinzufügbar ist, muss die Stimme entsprechend interpretiert und ggf. transferiert werden. In einem solchen Fall gibt es verschiedene Szenarien, die auftreten können:
+
+1: Gast 1 reicht Interpret XY als Wunsch ein. Gast 2 wünscht sich ein bestimmtes Lied von Interpret XY. 
+Lösung: Das von Gast 1 gewünschte Lied erhält durch diese Übereinstimmung eine weitere Stimme.
+
+2: Gast 1 wünscht sich einen bestimmten Interpreten. Es ist bisher noch kein Song von diesem Interpreten eingereicht worden. 
+Lösung: Der aktuelle Top-Song des Interpreten wird herausgesucht und eingereicht und erhält eine Stimme. 
+
+
+Mit diesen Überlegungen sollen mögliche Redundanzen sowie unverwertbare Datensätze vermieden sowie dem DJ die Arbeit des Sortierens abgenommen werden. Die beschriebene "Zusammenfassung" einiger Stimmen unterstützt die Bündelung der Vorlieben der Gäste.
+
+### Anforderungen der Stakeholder
+Um unseren Lösungsansatz und die folgende Konzeption der Anwendung möglichst nutzerfreundlich und effizient gestalten zu können, haben wir einen genaueren Blick auf die Stakeholder geworfen.
+
+## Domänenmodell
+
+## Anwendungslogik
+
+## Konzeption der REST-Schnittstelle
+
+### Auswahl der API
+
+### Allgemeine Statuscodes
+
+### Ressources
+
