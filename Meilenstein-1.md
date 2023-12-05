@@ -18,8 +18,9 @@ Lösung: Das von Gast 1 gewünschte Lied erhält durch diese Übereinstimmung ei
 2: Gast 1 wünscht sich einen bestimmten Interpreten. Es ist bisher noch kein Song von diesem Interpreten eingereicht worden. 
 Lösung: Der aktuelle Top-Song des Interpreten wird herausgesucht und eingereicht und erhält eine Stimme. 
 
+Auch kann es zu einer doppelten Einreichung kommen. Deswegen wollen wir einen Mechanismus implementieren, der überprüft, ob ein gewünschtes Lied schon eingereicht wurde, und falls ja, diesem entsprechend eine Stimme hinzufügen.
 
-Mit diesen Überlegungen sollen mögliche Redundanzen sowie unverwertbare Datensätze vermieden sowie dem DJ die Arbeit des Sortierens abgenommen werden. Die beschriebene "Zusammenfassung" einiger Stimmen unterstützt die Bündelung der Vorlieben der Gäste.
+Mit diesen Überlegungen sollen Redundanzen und unverwertbare Datensätze vermieden sowie dem DJ die Arbeit des Sortierens abgenommen werden. Die beschriebene "Zusammenfassung" einiger Stimmen unterstützt die Bündelung der Vorlieben der Gäste.
 
 ### Anforderungen der Stakeholder
 Um unseren Lösungsansatz und die folgende Konzeption der Anwendung möglichst nutzerfreundlich und effizient gestalten zu können, haben wir einen genaueren Blick auf die Stakeholder geworfen.
