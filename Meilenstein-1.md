@@ -110,6 +110,8 @@ Was in dieser Struktur natürlich noch fehlt, ist die Spotify-Authentifikation. 
 
 ### Interne Datenstruktur
 
+Die interne Datenstruktur in Form von 
+
 /playlists `POST`
 ```
 // Request
@@ -217,14 +219,14 @@ Was in dieser Struktur natürlich noch fehlt, ist die Spotify-Authentifikation. 
 ```
 // Request
 {
-"username": "justmeike"
+"username": "idlehann"
 }
 
 // Response
 {
-"id": "5710eccc-2dcc-4e0a-a150-4f199da01ae2"
-"username": "justmeike"
-"playlists": []
+"id": "be10daa7-496f-423b-8e46-8241f1291eff"
+"username": "idlehann"
+"playlists": [  ]
 }
 ```
 
@@ -232,9 +234,9 @@ Was in dieser Struktur natürlich noch fehlt, ist die Spotify-Authentifikation. 
 ```
 // Response
 {
-"id": "5710eccc-2dcc-4e0a-a150-4f199da01ae2"
-"username": "justmeike"
-"playlists": []
+"id": "be10daa7-496f-423b-8e46-8241f1291eff"
+"username": "idlehann"
+"playlists": [  ]
 }
 ```
 
