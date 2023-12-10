@@ -100,9 +100,9 @@ Erklärung der spezifischen Statuscodes (abweichend je nach Anfrage/Ressource ->
 | /playlists/{playlistid}/songs | `DELETE` | Löscht alle Songs der Playlist |  |  | 204 401 404 |
 | /playlists/{playlistid}/songs/{songid} | `DELETE` | Löscht einen bestimmten Song aus der Playlist |  |  | 204 401 403 404 |
 | /users | `POST` | Fügt einen neuen Nutzer hinzu | JSON | JSON | 201 |
-| /users/{userid} | `GET` | Gibt einen bestimmten Nutzer zurück | JSON | JSON | 200 404 |
+| /users/{userid} | `GET` | Gibt einen bestimmten Nutzer zurück |  | JSON | 200 404 |
 | /users/{userid} | `DELETE` | Löscht einen bestimmten Nutzer |  |  | 204 401 403 404 |
-| /users/{userid}/playlists | `GET` | Zeigt alle Playlists an, an denen der Nutzer teilnimmt |  |  | 200 401 403 404 |
+| /users/{userid}/playlists | `GET` | Zeigt alle Playlists an, an denen der Nutzer teilnimmt |  | JSON | 200 401 403 404 |
 
 Die Identifikation der Ressourcen fand auf Grundlage des Domänenmodells sowie des Anwendungslogik-Modells statt, wobei die Ressourcen den Entitäten des Modells der Anwendungslogik entsprechen. Es wurden zugriffverweigernde HTTP-Statuscodes (401, 403) hinzugefügt, die unbefugtes Verändern oder Löschen der Playlist/Songs verhindern sollen. So ist es zum Beispiel nur dem Admin einer Playlist erlaubt, die Playlist oder Songs zu löschen. 
 Was in dieser Struktur natürlich noch fehlt, ist die Spotify-Authentifikation. Hier nehmen wir im folgenden Abschnitt "Interne Datenstruktur" an, dass sich ein Nutzer darüber angemeldet hat (und Admin einer Playlist ist) und so alle Requests erfolgreich verlaufen.
