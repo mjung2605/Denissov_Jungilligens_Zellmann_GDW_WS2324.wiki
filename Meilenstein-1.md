@@ -59,7 +59,32 @@ Das System muss Benutzerfreundlichkeit und User Experience (UX) priorisieren.
 
 ### Auswahl der API
 
-### Allgemeine Statuscodes
+### Ressourcen-Konzeption
 
-### Ressources
+Erklärung der allgemeinen Statuscodes:
 
+400: Request hat Syntaxfehler
+404: Ressource nicht gefunden
+500: Interner Serverfehler
+501: Methode nicht implementiert
+...
+
+Erklärung der spezifischen Statuscodes (abweichend je nach Anfrage/Ressource -> siehe Tabelle):
+
+200: Erfolgreiche Request, Ergebnis in Response
+201: Erfolgreiche Request, Ressource erstellt
+204: Erfolgreiche Request, aber Response ohne Content
+401: Ein nicht authentifizierter Nutzer darf diese Anfrage nicht durchführen
+403: (Authentifizierter) Benutzer hat keine Berechtigung, diese Request durchzuführen
+
+
+| Ressource | HTTP-Verb | Beschreibung | Content Type Request | Content Type Response | Statuscode |
+| --- | --- | --- | --- | --- | --- |
+| /playlists | `POST` | Erstellt eine neue Playlist | JSON | JSON |  |
+| /playlists/{playlistid}/songs | `POST` | Fügt einen neuen Song hinzu | JSON | JSON | 201 401 |
+| /playlists/{playlistid}/songs | `GET` | Gibt alle Songs zurück | | JSON | 200 404 |
+| /playlists/{playlistid}/songs | `DELETE` | Löscht alle Songs der Playlist | | JSON | 200 401 404 |
+| /playlists/{playlistid}/songs/{songid} | `DELETE` | Löscht den Song aus der Playlist | | JSON | 200 401 403 404 |
+
+
+### Interne Datenstruktur
