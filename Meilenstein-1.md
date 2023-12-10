@@ -82,9 +82,9 @@ Erklärung der spezifischen Statuscodes (abweichend je nach Anfrage/Ressource ->
 | --- | --- | --- | --- | --- | --- |
 | /playlists | `POST` | Erstellt eine neue Playlist | JSON | JSON |  |
 | /playlists/{playlistid}/songs | `POST` | Fügt einen neuen Song hinzu | JSON | JSON | 201 401 |
-| /playlists/{playlistid}/songs | `GET` | Gibt alle Songs zurück | | JSON | 200 404 |
-| /playlists/{playlistid}/songs | `DELETE` | Löscht alle Songs der Playlist | | JSON | 200 401 404 |
-| /playlists/{playlistid}/songs/{songid} | `DELETE` | Löscht den Song aus der Playlist | | JSON | 200 401 403 404 |
+| /playlists/{playlistid}/songs | `GET` | Gibt alle Songs zurück |  | JSON | 200 404 |
+| /playlists/{playlistid}/songs | `DELETE` | Löscht alle Songs der Playlist |  | JSON | 200 401 404 |
+| /playlists/{playlistid}/songs/{songid} | `DELETE` | Löscht den Song aus der Playlist |  | JSON | 200 401 403 404 |
 
 
 ### Interne Datenstruktur
