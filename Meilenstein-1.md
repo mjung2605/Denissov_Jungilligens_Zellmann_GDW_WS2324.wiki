@@ -111,5 +111,10 @@ Die Identifikation der Ressourcen fand auf Grundlage des Domänenmodells sowie d
 
 /playlists `POST`
 ```
-fdf
+// Request
+{
+"partyLoc": "Am Sandberg 1"
+"partyDate": "26.01.2024"
+"partyTime": "19:00 Uhr"
+}
 ```
