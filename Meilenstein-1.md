@@ -8,7 +8,7 @@ Das Projekt umfasst eine Web-Applikation, die unterstützend auf privaten Partys
 
 Bei z.B. zu wenigen Einreichungen kann die Playlist auch nach Wunsch mit dem Spotify-internen "enhance"-Feature, welches Playlists analysiert und weitere passende Songs hinzufügt, erweitert werden.
 
-Die Anzahl an Stimmen pro Nutzer ist auf eine pro Song/Interpret limitiert, aber es kann für beliebig viele Songs abgestimmt werden. Dies vermeidet Spam-Voting aber ermöglicht den Nutzern dennoch, für alle gewünschten Songs abzustimmen, damit die generierte Playlist die Wünsche möglichst realitätsgetreu darstellt.
+Die Anzahl an Stimmen pro Nutzer ist auf eine pro Song/Interpret limitiert, aber es kann für beliebig viele Songs abgestimmt werden. Dies vermeidet Spam-Voting, aber ermöglicht den Nutzern dennoch, für alle gewünschten Songs abzustimmen, damit die generierte Playlist die Wünsche möglichst realitätsgetreu darstellt.
 
 Die Auswertung, aus der eine Playlist generiert wird, findet Song-basiert statt. Wird sich aber ein Interpret gewünscht, also etwas, was nicht direkt als Item der Playlist hinzufügbar ist, muss die Stimme entsprechend interpretiert und ggf. transferiert werden. In einem solchen Fall gibt es verschiedene Szenarien, die auftreten können:
 
