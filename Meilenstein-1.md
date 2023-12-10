@@ -22,8 +22,15 @@ Auch kann es zu einer doppelten Einreichung kommen. Deswegen wollen wir einen Me
 
 Mit diesen Überlegungen sollen Redundanzen und unverwertbare Datensätze vermieden sowie dem DJ die Arbeit des Sortierens abgenommen werden. Die beschriebene "Zusammenfassung" einiger Stimmen unterstützt die Bündelung der Vorlieben der Gäste.
 
-### Anforderungen der Stakeholder
-Um unseren Lösungsansatz und die folgende Konzeption der Anwendung möglichst nutzerfreundlich und effizient gestalten zu können, haben wir einen genaueren Blick auf die Stakeholder geworfen.
+### Anforderungsermittlung
+Um unseren Lösungsansatz und die folgende Konzeption der Anwendung möglichst nutzerfreundlich und effizient gestalten zu können, haben wir einen genaueren Blick auf die Anforderungsermittlung geworfen.
+
+Das System muss ein unkompliziertes Hinzufügen gewünschter Songs in die Partyplaylist ermöglichen
+Das System muss Songs nach Genres sortieren und dem DJ logische Zusammenstellungen vorschlagen können
+Das System muss eine Übersicht über bereits abgegebene Musikvorschläge für alle Partygäste und DJ ersichtlich machen
+Das System muss Benutzerfreundlichkeit und User Experience (UX) priorisieren
+
+## Erfordernisse der Stakeholder
 
 ## Domänenmodell
 
