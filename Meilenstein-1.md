@@ -126,6 +126,7 @@ Was in dieser Struktur natürlich noch fehlt, ist die Spotify-Authentifikation. 
 "partyDate": "26.01.2024"
 "partyTime": "19:00 Uhr"
 "admin": "justmeike"
+"users": 
 }
 ```
 
@@ -254,16 +255,17 @@ Was in dieser Struktur natürlich noch fehlt, ist die Spotify-Authentifikation. 
 "partyDate": "03.03.2024"
 "partyTime": "14:00 Uhr"
 "admin": "sapphicsvt"
-"users": [
-{ 
-"id": "8257311a-649b-45e5-a7d9-d7dfa8ae8d31"
-"username": "sapphicsvt"
-},
-{ 
-"id": "5710eccc-2dcc-4e0a-a150-4f199da01ae2"
-"username": "justmeike"
-}
-]
+"users": 
+  [
+    { 
+    "id": "8257311a-649b-45e5-a7d9-d7dfa8ae8d31"
+    "username": "sapphicsvt"
+    },
+    { 
+    "id": "5710eccc-2dcc-4e0a-a150-4f199da01ae2"
+    "username": "justmeike"
+    }
+  ]
 }
 }
 ```
