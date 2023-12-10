@@ -126,7 +126,14 @@ Was in dieser Struktur natürlich noch fehlt, ist die Spotify-Authentifikation. 
 "partyDate": "26.01.2024"
 "partyTime": "19:00 Uhr"
 "admin": "justmeike"
+"songs": [  ]
 "users": 
+  [
+    {
+    "id": 
+    "username": "justmeike"
+    }
+  ]
 }
 ```
 
@@ -139,18 +146,14 @@ Was in dieser Struktur natürlich noch fehlt, ist die Spotify-Authentifikation. 
 "partyDate": "26.01.2024"
 "partyTime": "19:00 Uhr"
 "admin": "justmeike"
-}
-```
-
-/playlists/{playlistid} `DELETE` 
-```
-// Response
-{
-"id": "000003e8-97a5-21ee-9900-325096b39f47"
-"partyLoc": "Am Sandberg 1"
-"partyDate": "26.01.2024"
-"partyTime": "19:00 Uhr"
-"admin": "justmeike"
+"songs": [  ]
+"users": 
+  [
+    {
+    "id": 
+    "username": "justmeike"
+    }
+  ]
 }
 ```
 
@@ -168,6 +171,8 @@ Was in dieser Struktur natürlich noch fehlt, ist die Spotify-Authentifikation. 
 "artist": "Tyla"
 "energylvl": "7.8"
 "votes": "1"
+"addedBy": "justmeike"
+"playlistid": "000003e8-97a5-21ee-9900-325096b39f47"
 }
 ```
 
@@ -180,13 +185,17 @@ Was in dieser Struktur natürlich noch fehlt, ist die Spotify-Authentifikation. 
 "artist": "Tyla"
 "energylvl": "6.1"
 "votes": "1"
+"addedBy": "justmeike"
+"playlistid": "000003e8-97a5-21ee-9900-325096b39f47"
 }, 
 {
 "id": "331298eb-c8c0-442b-b84b-e1476cc7e8a8"
 "name": "greedy"
 "artist": "Tate McRae"
 "energylvl": "7.0"
-"votes": "3"
+"votes": "2"
+"addedBy": "justmeike"
+"playlistid": "000003e8-97a5-21ee-9900-325096b39f47"
 }, ...
 ```
 
@@ -199,6 +208,8 @@ Was in dieser Struktur natürlich noch fehlt, ist die Spotify-Authentifikation. 
 "artist": "Tyla"
 "energylvl": "6.1"
 "votes": "1"
+"addedBy": "justmeike"
+"playlistid": "000003e8-97a5-21ee-9900-325096b39f47"
 } 
 ```
 
@@ -213,6 +224,7 @@ Was in dieser Struktur natürlich noch fehlt, ist die Spotify-Authentifikation. 
 {
 "id": "5710eccc-2dcc-4e0a-a150-4f199da01ae2"
 "username": "justmeike"
+"playlists": []
 }
 ```
 
@@ -222,6 +234,7 @@ Was in dieser Struktur natürlich noch fehlt, ist die Spotify-Authentifikation. 
 {
 "id": "5710eccc-2dcc-4e0a-a150-4f199da01ae2"
 "username": "justmeike"
+"playlists": []
 }
 ```
 
@@ -234,20 +247,32 @@ Was in dieser Struktur natürlich noch fehlt, ist die Spotify-Authentifikation. 
 "partyDate": "26.01.2024"
 "partyTime": "19:00 Uhr"
 "admin": "justmeike"
-"users": [
-{ 
-"id": "5710eccc-2dcc-4e0a-a150-4f199da01ae2"
-"username": "justmeike"
-},
-{ 
-"id": "be10daa7-496f-423b-8e46-8241f1291eff"
-"username": "idlehann"
-},
-{ 
-"id": "8257311a-649b-45e5-a7d9-d7dfa8ae8d31"
-"username": "sapphicsvt"
-}
-]
+"songs": 
+  [
+    {
+    "id": "2a2d5702-477d-4bb8-8f4b-8622195ada99"
+    "name": "Water"
+    "artist": "Tyla"
+    "energylvl": "6.1"
+    "votes": "1"
+    "addedBy": "justmeike"
+    }
+  ]
+"users": 
+  [
+    { 
+    "id": "5710eccc-2dcc-4e0a-a150-4f199da01ae2"
+    "username": "justmeike"
+    },
+    { 
+    "id": "be10daa7-496f-423b-8e46-8241f1291eff"
+    "username": "idlehann"
+    },
+    { 
+    "id": "8257311a-649b-45e5-a7d9-d7dfa8ae8d31"
+    "username": "sapphicsvt"
+    }
+  ]
 },  
 {
 "id": "8d7c6fb6-8859-48f2-9b7b-c8691d8d796e"
@@ -255,6 +280,25 @@ Was in dieser Struktur natürlich noch fehlt, ist die Spotify-Authentifikation. 
 "partyDate": "03.03.2024"
 "partyTime": "14:00 Uhr"
 "admin": "sapphicsvt"
+"songs":
+  [
+    {
+    "id": "2a2d5702-477d-4bb8-8f4b-8622195ada99"
+    "name": "Water"
+    "artist": "Tyla"
+    "energylvl": "6.1"
+    "votes": "1"
+    "addedBy": "justmeike"
+    }, 
+    {
+    "id": "331298eb-c8c0-442b-b84b-e1476cc7e8a8"
+    "name": "greedy"
+    "artist": "Tate McRae"
+    "energylvl": "7.0"
+    "votes": "2"
+    "addedBy": "justmeike"
+    }
+  ]
 "users": 
   [
     { 
