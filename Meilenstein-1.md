@@ -313,5 +313,4 @@ Die interne Datenstruktur in Form von
     }
   ]
 }
-}
 ```
