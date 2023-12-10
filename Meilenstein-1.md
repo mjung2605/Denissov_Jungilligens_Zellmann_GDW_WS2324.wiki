@@ -64,17 +64,25 @@ Das System muss Benutzerfreundlichkeit und User Experience (UX) priorisieren.
 Erklärung der allgemeinen Statuscodes:
 
 400: Request hat Syntaxfehler
+
 404: Ressource nicht gefunden
+
 500: Interner Serverfehler
+
 501: Methode nicht implementiert
+
 ...
 
 Erklärung der spezifischen Statuscodes (abweichend je nach Anfrage/Ressource -> siehe Tabelle):
 
 200: Erfolgreiche Request, Ergebnis in Response
+
 201: Erfolgreiche Request, Ressource erstellt
+
 204: Erfolgreiche Request, aber Response ohne Content
+
 401: Ein nicht authentifizierter Nutzer darf diese Anfrage nicht durchführen
+
 403: (Authentifizierter) Benutzer hat keine Berechtigung, diese Request durchzuführen
 
 
