@@ -92,7 +92,7 @@ Erklärung der spezifischen Statuscodes (abweichend je nach Anfrage/Ressource ->
 | Ressource | HTTP-Verb | Beschreibung | Content Type Request | Content Type Response | Statuscode |
 | --- | --- | --- | --- | --- | --- |
 | /playlists | `POST` | Erstellt eine neue Playlist | JSON | JSON | 201 401 |
-| /playlists/{playlistid} | `GET` | Gibt eine bestimmte Playlist zurück | JSON | JSON | 200 |
+| /playlists/{playlistid} | `GET` | Gibt eine bestimmte Playlist zurück |  | JSON | 200 |
 | /playlists/{playlistid} | `DELETE` | Löscht eine bestimmte Playlist |  |  | 204 401 403 |
 | /playlists/{playlistid}/songs | `POST` | Fügt einen neuen Song hinzu | JSON | JSON | 201 401 |
 | /playlists/{playlistid}/songs | `GET` | Gibt alle Songs zurück |  | JSON | 200 |
@@ -105,6 +105,7 @@ Erklärung der spezifischen Statuscodes (abweichend je nach Anfrage/Ressource ->
 | /users/{userid}/playlists | `GET` | Zeigt alle Playlists an, an denen der Nutzer teilnimmt |  |  | 200 401 403 404 |
 
 Die Identifikation der Ressourcen fand auf Grundlage des Domänenmodells sowie des Anwendungslogik-Modells statt, wobei die Ressourcen den Entitäten des Modells der Anwendungslogik entsprechen. Es wurden zugriffverweigernde HTTP-Statuscodes (401, 403) hinzugefügt, die unbefugtes Verändern oder Löschen der Playlist/Songs verhindern sollen. So ist es zum Beispiel nur dem Admin einer Playlist erlaubt, die Playlist oder Songs zu löschen. 
+Was in dieser Struktur natürlich noch fehlt, ist die Spotify-Authentifikation. Hier nehmen wir im folgenden Abschnitt "Interne Datenstruktur" an, dass sich ein Nutzer darüber angemeldet hat (und Admin einer Playlist ist) und so alle Requests erfolgreich verlaufen.
 
 
 ### Interne Datenstruktur
@@ -116,5 +117,153 @@ Die Identifikation der Ressourcen fand auf Grundlage des Domänenmodells sowie d
 "partyLoc": "Am Sandberg 1"
 "partyDate": "26.01.2024"
 "partyTime": "19:00 Uhr"
+}
+
+// Response
+{
+"id": "000003e8-97a5-21ee-9900-325096b39f47"
+"partyLoc": "Am Sandberg 1"
+"partyDate": "26.01.2024"
+"partyTime": "19:00 Uhr"
+"admin": "justmeike"
+}
+```
+
+/playlists/{playlistid} `GET` 
+```
+// Response
+{
+"id": "000003e8-97a5-21ee-9900-325096b39f47"
+"partyLoc": "Am Sandberg 1"
+"partyDate": "26.01.2024"
+"partyTime": "19:00 Uhr"
+"admin": "justmeike"
+}
+```
+
+/playlists/{playlistid} `DELETE` 
+```
+// Response
+{
+"id": "000003e8-97a5-21ee-9900-325096b39f47"
+"partyLoc": "Am Sandberg 1"
+"partyDate": "26.01.2024"
+"partyTime": "19:00 Uhr"
+"admin": "justmeike"
+}
+```
+
+/playlists/{playlistid}/songs `POST` 
+```
+// Request
+{
+"name": "Water"
+"artist": "Tyla"
+}
+// Response
+{
+"id": "2a2d5702-477d-4bb8-8f4b-8622195ada99"
+"name": "Water"
+"artist": "Tyla"
+"energylvl": "7.8"
+"votes": "1"
+}
+```
+
+/playlists/{playlistid}/songs `GET` 
+```
+// Response
+{
+"id": "2a2d5702-477d-4bb8-8f4b-8622195ada99"
+"name": "Water"
+"artist": "Tyla"
+"energylvl": "6.1"
+"votes": "1"
+}, 
+{
+"id": "331298eb-c8c0-442b-b84b-e1476cc7e8a8"
+"name": "greedy"
+"artist": "Tate McRae"
+"energylvl": "7.0"
+"votes": "3"
+}, ...
+```
+
+/playlists/{playlistid}/songs/{songid} `GET` 
+```
+// Response
+{
+"id": "2a2d5702-477d-4bb8-8f4b-8622195ada99"
+"name": "Water"
+"artist": "Tyla"
+"energylvl": "6.1"
+"votes": "1"
+} 
+```
+
+/users `POST`
+```
+// Request
+{
+"username": "justmeike"
+}
+
+// Response
+{
+"id": "5710eccc-2dcc-4e0a-a150-4f199da01ae2"
+"username": "justmeike"
+}
+```
+
+/users/{userid} `GET`
+```
+// Response
+{
+"id": "5710eccc-2dcc-4e0a-a150-4f199da01ae2"
+"username": "justmeike"
+}
+```
+
+/users/{userid}/playlists `GET`
+```
+// Response
+{
+"id": "000003e8-97a5-21ee-9900-325096b39f47"
+"partyLoc": "Am Sandberg 1"
+"partyDate": "26.01.2024"
+"partyTime": "19:00 Uhr"
+"admin": "justmeike"
+"users": [
+{ 
+"id": "5710eccc-2dcc-4e0a-a150-4f199da01ae2"
+"username": "justmeike"
+},
+{ 
+"id": "be10daa7-496f-423b-8e46-8241f1291eff"
+"username": "idlehann"
+},
+{ 
+"id": "8257311a-649b-45e5-a7d9-d7dfa8ae8d31"
+"username": "sapphicsvt"
+}
+]
+},  
+{
+"id": "8d7c6fb6-8859-48f2-9b7b-c8691d8d796e"
+"partyLoc": "Steinmüllerallee 3"
+"partyDate": "03.03.2024"
+"partyTime": "14:00 Uhr"
+"admin": "sapphicsvt"
+"users": [
+{ 
+"id": "8257311a-649b-45e5-a7d9-d7dfa8ae8d31"
+"username": "sapphicsvt"
+},
+{ 
+"id": "5710eccc-2dcc-4e0a-a150-4f199da01ae2"
+"username": "justmeike"
+}
+]
+}
 }
 ```
