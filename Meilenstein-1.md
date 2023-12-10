@@ -65,15 +65,13 @@ Erklärung der allgemeinen Statuscodes:
 
 400: Request hat Syntaxfehler
 
-404: Ressource nicht gefunden
-
 500: Interner Serverfehler
 
 501: Methode nicht implementiert
 
 ...
 
-Erklärung der spezifischen Statuscodes (abweichend je nach Anfrage/Ressource -> siehe Tabelle):
+Erklärung der spezifischen Statuscodes (abweichend je nach Anfrage/Ressource -> siehe Ressourcen-Konzeption):
 
 200: Erfolgreiche Request, Ergebnis in Response
 
@@ -85,18 +83,31 @@ Erklärung der spezifischen Statuscodes (abweichend je nach Anfrage/Ressource ->
 
 403: (Authentifizierter) Benutzer hat keine Berechtigung, diese Request durchzuführen
 
+404: Ressource nicht gefunden
+
 
 ### Ressourcen-Konzeption
 
 
 | Ressource | HTTP-Verb | Beschreibung | Content Type Request | Content Type Response | Statuscode |
 | --- | --- | --- | --- | --- | --- |
-| /playlists | `POST` | Erstellt eine neue Playlist | JSON | JSON |  |
+| /playlists | `POST` | Erstellt eine neue Playlist | JSON | JSON | 201 401 |
+| /playlists/{playlistid} | `GET` | Gibt eine bestimmte Playlist zurück | JSON | JSON | 200 |
+| /playlists/{playlistid} | `DELETE` | Löscht eine bestimmte Playlist |  |  | 204 401 403 |
 | /playlists/{playlistid}/songs | `POST` | Fügt einen neuen Song hinzu | JSON | JSON | 201 401 |
-| /playlists/{playlistid}/songs | `GET` | Gibt alle Songs zurück |  | JSON | 200 404 |
-| /playlists/{playlistid}/songs | `DELETE` | Löscht alle Songs der Playlist |  | JSON | 200 401 404 |
-| /playlists/{playlistid}/songs/{songid} | `DELETE` | Löscht den Song aus der Playlist |  | JSON | 200 401 403 404 |
-| /playlists/{playlistid}/songs/{songid} | `DELETE` | Löscht den Song aus der Playlist |  | JSON | 200 401 403 404 |
+| /playlists/{playlistid}/songs | `GET` | Gibt alle Songs zurück |  | JSON | 200 |
+| /playlists/{playlistid}/songs/{songid} | `GET` | Gibt einen bestimmten Song zurück | JSON | JSON | 200 404 |
+| /playlists/{playlistid}/songs | `DELETE` | Löscht alle Songs der Playlist |  |  | 204 401 404 |
+| /playlists/{playlistid}/songs/{songid} | `DELETE` | Löscht einen bestimmten Song aus der Playlist |  |  | 204 401 403 404 |
+| /users | `POST` | Fügt einen neuen Nutzer hinzu | JSON | JSON | 201 |
+| /users/{userid} | `GET` | Gibt einen bestimmten Nutzer zurück | JSON | JSON | 200 404 |
+| /users/{userid}/playlists | `PUT` | Ändert die Rolle eines Nutzers |  |  | 200 401 403 404 |
+| /users/{userid} | `DELETE` | Löscht einen bestimmten Nutzer |  |  | 204 401 403 404 |
+| /users/{userid}/playlists | `GET` | Zeigt alle Playlists an, an denen der Nutzer teilnimmt |  |  | 200 401 403 404 |
+
+Die Identifikation der Ressourcen fand auf Grundlage des Domänenmodells sowie des Anwendungslogik-Modells statt, wobei die Ressourcen den Entitäten des Modells der Anwendungslogik entsprechen. Es wurden zugriffverweigernde HTTP-Statuscodes (401, 403) hinzugefügt, die unbefugtes Verändern oder Löschen der Playlist/Songs verhindern sollen. So ist es zum Beispiel nur dem Admin erlaubt, die Rolle anderer Nutzer zu ändern oder Songs/Playlists zu löschen. (Die Zuordnung der angemeldeten Nutzer zu den Rollen "admin" und "guest" ist der Modellierung im Domänenmodell zu entnehmen, der "DJ" der Party übernimmt hier die Admin-Rolle).
 
 
 ### Interne Datenstruktur
+
+/playlists
