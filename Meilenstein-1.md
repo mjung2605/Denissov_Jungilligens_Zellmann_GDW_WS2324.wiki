@@ -26,8 +26,11 @@ Mit diesen Überlegungen sollen Redundanzen und unverwertbare Datensätze vermie
 Um unseren Lösungsansatz und die folgende Konzeption der Anwendung möglichst nutzerfreundlich und effizient gestalten zu können, haben wir einen genaueren Blick auf die Anforderungsermittlung geworfen.
 
 Das System muss ein unkompliziertes Hinzufügen gewünschter Songs in die Partyplaylist ermöglichen
+
 Das System muss Songs nach Genres sortieren und dem DJ logische Zusammenstellungen vorschlagen können
+
 Das System muss eine Übersicht über bereits abgegebene Musikvorschläge für alle Partygäste und DJ ersichtlich machen
+
 Das System muss Benutzerfreundlichkeit und User Experience (UX) priorisieren
 
 ## Erfordernisse der Stakeholder
