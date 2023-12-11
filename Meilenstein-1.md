@@ -323,6 +323,7 @@ Die interne Datenstruktur in Form von
 ```
 ## Proof of Concept
 
-![image](https://github.com/mjung2605/Denissov_Jungilligens_Zellmann_GDW_WS2324/assets/92305681/8f2a77c7-0049-47b4-9114-2280821bf157)
+![image](https://github.com/mjung2605/Denissov_Jungilligens_Zellmann_GDW_WS2324/assets/92305681/3d85230d-e57a-4088-9d32-651d33b312cb)
+
 
 
