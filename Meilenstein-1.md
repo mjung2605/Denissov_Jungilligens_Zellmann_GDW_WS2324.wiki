@@ -64,6 +64,8 @@ Das System muss Benutzerfreundlichkeit und User Experience (UX) priorisieren.
 
 ## Anwendungslogik
 
+![image](https://github.com/mjung2605/Denissov_Jungilligens_Zellmann_GDW_WS2324/assets/92305681/b3270473-ccf7-46b8-8a01-5faa23048642)
+
 ## Konzeption der REST-Schnittstelle
 
 ### Statuscodes
