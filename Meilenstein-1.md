@@ -122,6 +122,8 @@ Was in dieser Struktur natürlich noch fehlt, ist die Spotify-Authentifikation. 
 
 Die genauere Datenstruktur von Requests und Responses haben wir hier mit Beispieldaten veranschaulicht. Die interne Strukturierung leitet sich aus unserem Anwendungslogik-Modell mit sowohl den Attributen der Entitäten als auch deren Beziehungen untereinander. 
 
+( Hier fand eine kleine Iteration der obigen Anwendungslogik statt: Wir haben uns entschieden, davon abzusehen, den Nutzern die Eigenschaft "Rolle" (DJ/Host oder Gast) zu geben, da dies sich ja von Playlist zu Playlist unterscheiden kann und viel Datenspeicher-Aufwand (mit zusätzlichen Beziehungen etc.) mit sich bringen würde. Stattdessen speichern wir einfach den Nutzernamen des Erstellers als Eigenschaft von einer Playlist ("'admin'") ab. Somit reicht ein einfacher Namensabgleich, falls ein Nutzer die Playlist z.B. löschen möchte, um zu prüfen, ob er dazu berechtigt ist (denn die Playlist löschen können soll nur der Admin/Ersteller). )
+
 /playlists `POST`
 ```
 // Request
