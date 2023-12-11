@@ -60,6 +60,8 @@ Das System muss Benutzerfreundlichkeit und User Experience (UX) priorisieren.
 
 ## Domänenmodell
 
+![image](https://github.com/mjung2605/Denissov_Jungilligens_Zellmann_GDW_WS2324/assets/92305681/71675005-f5c4-4835-830d-93638ce04d3e)
+
 ## Anwendungslogik
 
 ## Konzeption der REST-Schnittstelle
