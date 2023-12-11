@@ -321,3 +321,6 @@ Die interne Datenstruktur in Form von
   ]
 }
 ```
+## Proof of Concept
+
+![image](https://github.com/mjung2605/Denissov_Jungilligens_Zellmann_GDW_WS2324/assets/92305681/f70aca99-72b5-4ebd-bda6-050800c9344c)
