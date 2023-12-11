@@ -37,6 +37,13 @@ Partygast fordert:
 
 DJ fordert:
 
+- Übersicht über bereits eingereichte Vorschläge und deren Anzahl
+
+- Vorschläge zu passenden Genre-Blendings (Übergängen)
+
+- Auswertung über (meist)gewünschte Vorschläge
+
+- Möglichkeit aus eingereichten Vorschlägen und Übergangsmöglichkeiten eine Partyplaylist zu erstellen
 
 
 
