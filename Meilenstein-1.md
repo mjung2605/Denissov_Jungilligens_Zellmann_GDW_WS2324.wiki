@@ -60,7 +60,7 @@ Das System muss Benutzerfreundlichkeit und User Experience (UX) priorisieren.
 
 ## Domänenmodell
 
-![image](https://github.com/mjung2605/Denissov_Jungilligens_Zellmann_GDW_WS2324/assets/92305681/71675005-f5c4-4835-830d-93638ce04d3e)
+![image](https://github.com/mjung2605/Denissov_Jungilligens_Zellmann_GDW_WS2324/assets/92305681/75284d81-5aa8-4ed4-9f9c-d92a44a85a2e)
 
 ## Anwendungslogik
 
