@@ -340,7 +340,8 @@ Für unseren extern einzubindenden Web-Service kamen Musik-Streaming-Plattformen
 
 ![image](https://github.com/mjung2605/Denissov_Jungilligens_Zellmann_GDW_WS2324/assets/92305681/3d85230d-e57a-4088-9d32-651d33b312cb)
 
-
+Leider lässt sich die benötigte Bibliothek com.adamratzman:spotify-api-kotlin-core:3.8.8 nicht einbinden, welche essenziell für die Verbindung zur Spotify-Web-API ist. Dadurch war leider auch keine Ausführung des PoCs möglich. Es wird noch nach Lösungen gesucht, diese Bibliothek nachträglich einzubinden.
+https://github.com/mjung2605/Denissov_Jungilligens_Zellmann_GDW_WS2324/blob/main/PocController.kt
 
 ## Arbeitsmatrix
 
