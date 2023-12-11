@@ -340,7 +340,7 @@ Für unseren extern einzubindenden Web-Service kamen Musik-Streaming-Plattformen
 
 ## Arbeitsmatrix
 
-| Aufgabe | Arthur | Alex 294 | Meike 319 |
+| Aufgabe | Arthur | Alex | Meike |
 |---|---|---|---|
 | Problemszenario | 33% | 33% | 33% |
 | Projektidee | 33% | 33% | 33% |
