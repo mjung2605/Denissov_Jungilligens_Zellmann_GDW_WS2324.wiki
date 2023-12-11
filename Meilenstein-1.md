@@ -6,7 +6,7 @@ Tim ist in seinem Freundeskreis bekannt dafür, auf privaten Studentenpartys die
 ### Projektidee
 Das Projekt umfasst eine Web-Applikation, die unterstützend auf privaten Partys eingesetzt werden kann, um die Musikwünsche der Gäste zu sammeln und zu sortieren. Gäste können gewünschte Lieder hinzufügen sowie die anderen bisher eingereichten Lieder sehen und ihre Stimme abgeben. Einreichen bzw. abstimmen kann man außerdem auch für einzelne Interpreten. Der Musikverantwortliche der Party (folglich als DJ bezeichnet) bekommt dann eine prozentuale Übersicht über die (meist-)gewünschten Lieder sowie eine generierte Playlist, die die Lieder nach ihrem Genre oder Energielevel sortiert wiedergibt, um Übergänge zwischen den Liedern möglichst nahtlos zu gestalten. Die statistische Übersicht hat dabei den Sinn, dem DJ und den Nutzern prägnant zu veranschaulichen, welche Musik sich auf der Party am meisten gewünscht wird. Sie hat also eine rein informierende Rolle, und zwar die Darstellung von der Auswertung der Stimmen, auf dessen Grundlage die Playlist generiert wird.
 
-Bei z.B. zu wenigen Einreichungen kann die Playlist auch nach Wunsch mit dem Spotify-internen "Enhance"-Feature, welches Playlists analysiert und weitere passende Songs hinzufügt, erweitert werden.
+Bei z.B. zu wenigen Einreichungen kann die Playlist auch nach Wunsch mit dem Spotify-internen "Enhance"-Feature, welches Playlists analysiert und weitere passende Songs hinzufügt, erweitert werden (Erläuterungen zur Auswahl der Spotify-Web-API finden sich weiter unten).
 
 Die Anzahl an Stimmen pro Nutzer ist auf eine pro Song/Interpret limitiert, aber es kann für beliebig viele Songs abgestimmt werden. Dies vermeidet Spam-Voting, aber ermöglicht den Nutzern dennoch, für alle gewünschten Songs abzustimmen, damit die generierte Playlist die Wünsche möglichst realitätsgetreu darstellt.
 
@@ -66,8 +66,6 @@ Das System muss Benutzerfreundlichkeit und User Experience (UX) priorisieren.
 
 ## Konzeption der REST-Schnittstelle
 
-### Auswahl der API
-
 ### Statuscodes
 
 Erklärung der allgemeinen Statuscodes:
@@ -106,6 +104,7 @@ Erklärung der spezifischen Statuscodes (abweichend je nach Anfrage/Ressource ->
 | /playlists/{playlistid}/songs | `POST` | Fügt einen neuen Song hinzu | JSON | JSON | 201 401 |
 | /playlists/{playlistid}/songs | `GET` | Gibt alle Songs zurück |  | JSON | 200 |
 | /playlists/{playlistid}/songs/{songid} | `GET` | Gibt einen bestimmten Song zurück | JSON | JSON | 200 404 |
+| /playlists/{playlistid}/songs/{songid} | `PUT` | Ändert Songdaten (hier: Stimmanzahl) | JSON |  | 204 401 404 |
 | /playlists/{playlistid}/songs | `DELETE` | Löscht alle Songs der Playlist |  |  | 204 401 404 |
 | /playlists/{playlistid}/songs/{songid} | `DELETE` | Löscht einen bestimmten Song aus der Playlist |  |  | 204 401 403 404 |
 | /users | `POST` | Fügt einen neuen Nutzer hinzu | JSON | JSON | 201 |
@@ -119,7 +118,7 @@ Was in dieser Struktur natürlich noch fehlt, ist die Spotify-Authentifikation. 
 
 ### Interne Datenstruktur
 
-Die interne Datenstruktur in Form von 
+Die genauere Datenstruktur von Requests und Responses haben wir hier mit Beispieldaten veranschaulicht. Die interne Strukturierung leitet sich aus unserem Anwendungslogik-Modell mit sowohl den Attributen der Entitäten als auch deren Beziehungen untereinander. 
 
 /playlists `POST`
 ```
@@ -323,7 +322,16 @@ Die interne Datenstruktur in Form von
   ]
 }
 ```
-## Proof of Concept
+## Einbindung Externer Web Service
+
+### Auswahl des Web-Services
+
+Für unseren extern einzubindenden Web-Service kamen Musik-Streaming-Plattformen in Frage, die möglichst gängig sind/eine hohe Nutzerzahl haben (um für Familiarität zu sorgen und die Wahrscheinlichkeit zu erhöhen, dass die Partygäste auf der besagten Streaming-Anwendung schon registriert sind und sich somit unkompliziert über diesen Account anmelden zu können), eine große Bandbreite an verfügbaren Songs aufweisen und die von uns benötigten Features in ihrer Web-API anbieten. Schaut man sich die großen Streaming-Services an, liegt Spotify weit vorne[1]. Der Vorteil bei Spotify ist außerdem die Plattformunabhängigkeit, die bei Spotifys größten Konkurrenten Apple Musik nicht gegeben ist. Die Web-API (https://developer.spotify.com/documentation/web-api) bietet eine Vielzahl von Features an, unter anderem für das Erstellen und Bearbeiten von Playlists, empfohlene Songs basiert auf schon hinzugefügten Songs sowie die Analyse der Audio-Features eines Tracks (z.B. energy, instrumentalness, liveness, valence, ...; Wir versuchen uns hier auf eine geringe Anzahl an Parametern zu konzentrieren. In der obigen Modellierung wurde nur der "energy"-Parameter [2] berücksichtigt.). Aufgrund dieser Vielfältigkeit an Nutzungsmöglichkeiten fiel unsere Entscheidung schnell auf die Spotify Web-API.
+
+[1] https://www.businessofapps.com/data/music-streaming-market/ (zuletzt abgerufen am 11.12.2023)
+[2] https://developer.spotify.com/documentation/web-api/reference/get-audio-features (zuletzt abgerufen am 11.12.2023)
+
+### Proof Of Concept
 
 ![image](https://github.com/mjung2605/Denissov_Jungilligens_Zellmann_GDW_WS2324/assets/92305681/3d85230d-e57a-4088-9d32-651d33b312cb)
 
