@@ -1,12 +1,12 @@
 ## Herleitung Projektidee
 
 ### Problemszenario
-Tim ist in seinem Freundeskreis bekannt dafür, auf privaten Studentenpartys die Musik aufzulegen und für Stimmung zu sorgen. Da die Gäste auf diesen Partys immer unterschiedlich sind und Tim auch nicht alle Präferenzen kennt, fällt es ihm oft schwer abzuschätzen, welche Musik und welches Genre auf der aktuellen Party am besten ankommt. Einzelnen Musikwünschen möchte er gerne nachgehen, aber er kennt die Lieder manchmal nicht und weiß nicht, ob sie zu der aktuellen Stimmung auf der Party passen würden. Tim hätte gerne eine Möglichkeit, eine Übersicht darüber zu bekommen, welche Art von Musik sich von den anwesenden Gästen gewünscht wird. Außerdem wüsste er gerne, ob ein einzelnes gewünschtes Lied zu der aktuellen Musik/Stimmung passt. Die einzelnen Anfragen und die darauffolgende eigene Recherche nehmen viel Zeit in Anspruch, die Tim lieber damit verbringen würde, seine DJ-Skills auf die Probe zu stellen und die Party zu genießen.
+Tim ist in seinem Freundeskreis bekannt dafür, auf privaten Studentenpartys die Musik aufzulegen und für Stimmung zu sorgen. Da die Musikvorlieben der Partygäste immer unterschiedlich sind und Tim auch nicht alle Präferenzen kennt, fällt es ihm oft schwer abzuschätzen, welche Musik und welches Genre auf der aktuellen Party am besten ankommen würde. Einzelnen Musikwünschen möchte er gerne nachgehen, aber er kennt die Lieder manchmal nicht und weiß nicht, ob sie zu der aktuellen Stimmung auf der Party passen würden. Tim hätte gerne eine Möglichkeit, eine Übersicht darüber zu bekommen, welche Art von Musik sich von den anwesenden Gästen gewünscht wird. Außerdem wüsste er gerne, ob ein einzelnes gewünschtes Lied zu der aktuellen Stimmungslage passt. Die einzelnen Anfragen und die darauffolgende eigene Recherche nehmen viel Zeit in Anspruch, die Tim lieber damit verbringen würde, seine DJ-Skills auf die Probe zu stellen und die Party zu genießen.
 
 ### Projektidee
-Das Projekt umfasst eine Web-Applikation, die unterstützend auf privaten Partys eingesetzt werden kann, um die Musikwünsche der Gäste zu sammeln und zu sortieren. Gäste können sich hier über einen gängigen Streaming-Dienst einloggen, gewünschte Lieder hinzufügen sowie die anderen bisher eingereichten Lieder sehen und ihre Stimme abgeben. Einreichen bzw. abstimmen kann man außerdem auch (für) einzelne Interpreten. Der Musikverantwortliche der Party (folglich als DJ bezeichnet) bekommt dann eine prozentuale Übersicht über die (meist-)gewünschten Lieder sowie eine generierte Playlist, die die Lieder nach ihrem Energielevel sortiert wiedergibt, um Übergänge zwischen den Liedern möglichst nahtlos zu gestalten. Die statistische Übersicht hat dabei den Sinn, dem DJ und den Nutzern prägnant zu veranschaulichen, welche Musik sich auf der Party am meisten generell gewünscht wird. Sie hat also eine rein informierende Rolle, und zwar die Darstellung von der Auswertung der Stimmen, auf dessen Grundlage die Playlist generiert wird.
+Das Projekt umfasst eine Web-Applikation, die unterstützend auf privaten Partys eingesetzt werden kann, um die Musikwünsche der Gäste zu sammeln und zu sortieren. Gäste können gewünschte Lieder hinzufügen sowie die anderen bisher eingereichten Lieder sehen und ihre Stimme abgeben. Einreichen bzw. abstimmen kann man außerdem auch für einzelne Interpreten. Der Musikverantwortliche der Party (folglich als DJ bezeichnet) bekommt dann eine prozentuale Übersicht über die (meist-)gewünschten Lieder sowie eine generierte Playlist, die die Lieder nach ihrem Genre oder Energielevel sortiert wiedergibt, um Übergänge zwischen den Liedern möglichst nahtlos zu gestalten. Die statistische Übersicht hat dabei den Sinn, dem DJ und den Nutzern prägnant zu veranschaulichen, welche Musik sich auf der Party am meisten gewünscht wird. Sie hat also eine rein informierende Rolle, und zwar die Darstellung von der Auswertung der Stimmen, auf dessen Grundlage die Playlist generiert wird.
 
-Bei z.B. zu wenigen Einreichungen kann die Playlist auch nach Wunsch mit dem Spotify-internen "enhance"-Feature, welches Playlists analysiert und weitere passende Songs hinzufügt, erweitert werden.
+Bei z.B. zu wenigen Einreichungen kann die Playlist auch nach Wunsch mit dem Spotify-internen "Enhance"-Feature, welches Playlists analysiert und weitere passende Songs hinzufügt, erweitert werden.
 
 Die Anzahl an Stimmen pro Nutzer ist auf eine pro Song/Interpret limitiert, aber es kann für beliebig viele Songs abgestimmt werden. Dies vermeidet Spam-Voting, aber ermöglicht den Nutzern dennoch, für alle gewünschten Songs abzustimmen, damit die generierte Playlist die Wünsche möglichst realitätsgetreu darstellt.
 
@@ -16,7 +16,7 @@ Die Auswertung, aus der eine Playlist generiert wird, findet Song-basiert statt.
 Lösung: Das von Gast 1 gewünschte Lied erhält durch diese Übereinstimmung eine weitere Stimme.
 
 2: Gast 1 wünscht sich einen bestimmten Interpreten. Es ist bisher noch kein Song von diesem Interpreten eingereicht worden. 
-Lösung: Der aktuelle Top-Song des Interpreten wird herausgesucht und eingereicht und erhält eine Stimme. 
+Lösung: Der aktuelle Top-Song des Interpreten wird herausgesucht, eingereicht und erhält eine Stimme. 
 
 Auch kann es zu einer doppelten Einreichung kommen. Deswegen wollen wir einen Mechanismus implementieren, der überprüft, ob ein gewünschtes Lied schon eingereicht wurde, und falls ja, diesem entsprechend eine Stimme hinzufügen.
 
@@ -24,7 +24,7 @@ Mit diesen Überlegungen sollen Redundanzen und unverwertbare Datensätze vermie
 
 ## Erfordernisse unserer Stakeholder
 
-Partygast fordert:
+Partygast:
 
 - unkompliziertes Hinzufügen gewünschter Songs
 
@@ -35,7 +35,7 @@ Partygast fordert:
 - Übersicht über (Anzahl) bereits eingereichter Songwünsche
 
 
-DJ fordert:
+DJ:
 
 - Übersicht über bereits eingereichte Vorschläge und deren Anzahl
 
@@ -48,13 +48,13 @@ DJ fordert:
 
 
 ### Anforderungsermittlung
-Um unseren Lösungsansatz und die folgende Konzeption der Anwendung möglichst nutzerfreundlich und effizient gestalten zu können, haben wir einen genaueren Blick auf die Anforderungsermittlung geworfen.
+Um unseren Lösungsansatz und die folgende Konzeption der Anwendung möglichst nutzerfreundlich und effizient gestalten zu können, haben wir einen genaueren Blick auf die Anforderungen an das System geworfen.
 
 Das System muss ein unkompliziertes Hinzufügen gewünschter Songs in die Partyplaylist ermöglichen.
 
 Das System muss Songs nach Genres sortieren und dem DJ logische Zusammenstellungen vorschlagen können.
 
-Das System muss eine Übersicht über bereits abgegebene Musikvorschläge für alle Partygäste und DJ ersichtlich machen.
+Das System muss eine Übersicht über bereits abgegebene Musikvorschläge für alle Partygäste + DJ ersichtlich machen.
 
 Das System muss Benutzerfreundlichkeit und User Experience (UX) priorisieren.
 
