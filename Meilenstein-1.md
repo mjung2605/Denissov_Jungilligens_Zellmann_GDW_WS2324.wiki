@@ -335,6 +335,19 @@ Für unseren extern einzubindenden Web-Service kamen Musik-Streaming-Plattformen
 ### Proof Of Concept
 
 ![image](https://github.com/mjung2605/Denissov_Jungilligens_Zellmann_GDW_WS2324/assets/92305681/3d85230d-e57a-4088-9d32-651d33b312cb)
+000000000
 
 
+## Arbeitsmatrix
 
+| Aufgabe | Arthur | Alex 294 | Meike 319 |
+|---|---|---|---|
+| Problemszenario | 33% | 33% | 33% |
+| Projektidee | 33% | 33% | 33% |
+| Stakeholder | 40% | 40% | 20% |
+| Anforderungen | 45% | 45% | 10% |
+| Domänenmodell | 30% | 30% | 40% |
+| Anwendungslogik | 20% | 20% | 60% |
+| REST-Konzeption | 15% | 15% | 70% |
+| Auswahl des Web-Services | 33% | 33% | 33% |
+| Proof Of Concept | 45% | 45% | 10% |
