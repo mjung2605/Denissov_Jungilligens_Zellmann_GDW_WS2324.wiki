@@ -335,7 +335,7 @@ Für unseren extern einzubindenden Web-Service kamen Musik-Streaming-Plattformen
 ### Proof Of Concept
 
 ![image](https://github.com/mjung2605/Denissov_Jungilligens_Zellmann_GDW_WS2324/assets/92305681/3d85230d-e57a-4088-9d32-651d33b312cb)
-000000000
+
 
 
 ## Arbeitsmatrix
