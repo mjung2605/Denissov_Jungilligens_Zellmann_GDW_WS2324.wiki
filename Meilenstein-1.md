@@ -323,4 +323,15 @@ Die interne Datenstruktur in Form von
 ```
 ## Proof of Concept
 
-![image](https://github.com/mjung2605/Denissov_Jungilligens_Zellmann_GDW_WS2324/assets/92305681/f70aca99-72b5-4ebd-bda6-050800c9344c)
+<html>
+<body>
+<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-dbc597b4-7fff-9722-41ff-d3a18b4f8182"><h2 dir="ltr" style="line-height:1.5;background-color:#ffffff;margin-top:18pt;margin-bottom:12pt;padding:0pt 0pt 5.1pt 0pt;"><span style="font-size:10.5pt;font-family:Arial,sans-serif;color:#161616;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Proof-of-Concept</span></h2><div dir="ltr" style="margin-left:0pt;" align="left">
+Beschreibung | Exit-Kriterien | Fall-Kriterien | Fallbacks
+-- | -- | -- | --
+Verbindung zu Spotify Web API muss hergestellt werden | Spotify Web API ist über einen Endpunkt erreichbar | Es kann keine Verbindung zur Spotify Web API hergestellt werden | Eine API eines anderen Musik-Streaming-Dienstes muss getestet werden
+Möglichkeit Daten von Spotify abzurufen (Songnamen, Alben, Interpreten und Genres) | System greift auf Daten von Spotify zu, indem es auf Spotify nach angeforderten Items sucht | Trotz Zugriff auf Spotify Web API werden nicht die gewünschten Items zurückgeliefert | Da Möglichkeit von Spotify angeboten wird, auf Syntaxfehler prüfen
+Suchfunktion für oben genannte Aspekte | System erhält Daten zu geforderten Suchkriterien | Dem System können entweder keine oder nur unbrauchbare Daten zurückgeliefert werden | Überprüfung, ob Suchparameter ( Bsp. q und type) korrekt gesetzt wurden
+
+</div></b><!--EndFragment-->
+</body>
+</html>
