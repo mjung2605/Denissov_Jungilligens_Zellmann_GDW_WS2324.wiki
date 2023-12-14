@@ -358,3 +358,4 @@ UPDATE 14.12.2023: PoC konnte erfolgreich durchgeführt werden. https://github.c
 | REST-Konzeption | 15% | 15% | 70% |
 | Auswahl des Web-Services | 33% | 33% | 33% |
 | Proof Of Concept | 45% | 45% | 10% |
+| Proof Of Concept revision | 0% | 0% | 100% |
