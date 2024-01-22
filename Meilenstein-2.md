@@ -22,7 +22,7 @@ Die Application wurde von uns mithilfe des Services Heroku deployed. Die URL, un
 [DEPLOYED Environment]()
 
 ## Textueller Use Case
-*use case* Zuordnung eines Songs zu einer Playlist
+##use case## Zuordnung eines Songs zu einer Playlist
 
 actors Benutzer, System, externer Webservice
 
