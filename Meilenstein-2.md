@@ -39,6 +39,9 @@ Die Methode /playlists/{playlistid}/songs wurde mit POST realisiert, da sie eine
 
 **end** Zuordnung eines Songs zu einer Playlist
 
+## Implementierung des Use Cases
+https://github.com/mjung2605/Denissov_Jungilligens_Zellmann_GDW_WS2324/blob/main/DJManager/src/main/kotlin/de/thkoeln/gm/djmanager/spotifyauths/SpotifyRestController.kt
+
 ## Arbeitsmatrix
 Da unser Team nur noch aus 2 Mitgliedern besteht, wurden die Aufgaben auf je 50% aufgeteilt. Dabei wurde zunächst das Feedback aus dem 1. Meilenstein überarbeitet (Im Meilenstein 2 inkludiert) und anschließend die Kriterien des 2. Meilensteins angegangen.
 
