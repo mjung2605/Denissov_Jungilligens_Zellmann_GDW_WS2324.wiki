@@ -22,29 +22,28 @@ Die Application wurde von uns mithilfe des Services Heroku deployed. Die URL, un
 [DEPLOYED Environment]()
 
 ## Textueller Use Case
-##use case## Zuordnung eines Songs zu einer Playlist
+**use case** Zuordnung eines Songs zu einer Playlist
 
-actors Benutzer, System, externer Webservice
+**actors** Benutzer, System, externer Webservice
 
-precondition Externer Webservice ist eingerichtet und konfiguriert
+**precondition** Externer Webservice ist eingerichtet und konfiguriert
 
-main flow
+**main flow**
 
 1. Der Benutzer hat für sich einen Songwunsch (Songtitel, Interpret, Genre, Energielevel) definiert und reicht diesen ein.
 2. Nach diesen Kriterien wird der gewünschte Song innerhalb des externen Webservice gesucht.
 3. Für den Fall, dass der gewünschte Song gefunden werden konnte, wird dieser der Playlist hinzugefügt und die Stimmenanzahl erhöht sich.
 4. Des Weiteren kann nach Songs eines bestimmten Interpreten oder Schlagwörtern gesucht werden, falls man den Songtitel nicht kennt. Dabei gibt der externe Webservice eine Liste der Songs zurück, die mit den eingegebenen Kriterien übereinstimmen. Der Benutzer wählt seinen Songwunsch aus den Vorschlägen aus, Punkt 3 folgt
 
-postcondition
-Der Songwunsch wurde erfolgreich eingereicht
+**postcondition** Der Songwunsch wurde erfolgreich eingereicht
 
-exceptional flow Web Service antwortet mit einem HTTP-Fehler oder gar nicht
+**exceptional flow** Web Service antwortet mit einem HTTP-Fehler oder gar nicht
 
 2a. Der gewünschte Song kann innerhalb des Web Service nicht gefunden werden 
 2b. Der Benutzer wird in Form einer Fehlermeldung darüber informiert
 3a. Sollte der gewünschte Song nicht gefunden werden, kann eine erneute Suche durchgeführt werden
 
-end Zuordnung eines Songs zu einer Playlist
+**end** Zuordnung eines Songs zu einer Playlist
 
 ## Arbeitsmatrix
 Da unser Team nur noch aus 2 Mitgliedern besteht, wurden die Aufgaben auf je 50% aufgeteilt. Dabei wurde zunächst das Feedback aus dem 1. Meilenstein überarbeitet (Im Meilenstein 2 inkludiert) und anschließend die Kriterien des 2. Meilensteins angegangen.
