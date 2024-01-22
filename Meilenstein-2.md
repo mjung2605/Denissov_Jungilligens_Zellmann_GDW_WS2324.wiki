@@ -4,7 +4,19 @@
 ![image](https://github.com/mjung2605/Denissov_Jungilligens_Zellmann_GDW_WS2324/assets/92305681/b6352edf-9470-498d-a7d0-7a14726dc82b)
 
 ## Anwendungslogik beschreiben
+1. Der Benutzer befindet sich auf einer Party und muss sich, um seinen Songwunsch einzureichen, in der Anwendung registrieren ( POST /users)
+2. Nach erfolgreicher Registrierung kann der Benutzer die Partyplaylist einsehen (GET /playlists/{playlistid}, GET /playlists/{playlistid}/songs)
+3. Der Benutzer besitzt die Möglichkeit Songwünsche in Form einer Abstimmung einzureichen. Dabei sucht der Benutzer nach einem Song mit entsprechendem Titel, Interpreten und Genre und wählt diesen zur Abstimmung hinzu. (POST /playlists/{playlistid}/songs). In dieser Methode wird auf den externen Webservice von Spotify zugegriffen. Der gewünschte Song wird mit einsehbarer Stimmanzahl der Playlist hinzugefügt.
+4. Sollte für den gewünschten Song bereits abgestimmt worden sein, so kann der Benutzer mit seiner Wahl eine weitere Stimme hinzufügen (PUT /playlists/{playlistid}/songs/{songid}).
+5. Der DJ kann alle eingereichten Songwünsche/Stimmen einsehen und anhanddessen die Reihenfolge der abgespielten Songs bestimmen. Dabei wird vor allem gezielt auf das jeweilige Genre und Energielevel abgezielt, um eine aufeinander abgestimmte Playlist abzuspielen. Für den Fall, dass ein eingereichter Song doch nicht mehr abgespielt werden soll, besteht die Option, diesen Song aus der Playlist zu löschen (DELETE /playlists/{playlistid}/songs/{songid})   
 
+
+- Song (Kriterien: Titel, Interpret) auswählen 
+- Song ist in Partylist enthalten (Songs in der Liste anzeigen, verändern)
+- Nutzer reicht einen Song ein (Song für Playlist auswählen) !
+- Nutzer stimmt für ein/mehrere Songs ab (Stimme abgeben) !
+- Nutzer besucht Party (registriert sich) !
+- Playlist gehört zur Party (Playlist anzeigen) !
 
 ## Warum mit Post und nicht mit Put gearbeitet wurde
 
