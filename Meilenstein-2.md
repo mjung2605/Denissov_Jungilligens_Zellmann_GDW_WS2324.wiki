@@ -13,14 +13,6 @@
 ## Warum mit Post und nicht mit Put gearbeitet wurde
 Die Methode /playlists/{playlistid}/songs wurde mit POST realisiert, da sie einen neuen Song mit allen seinen Attributen in die Partyplaylist einfügt. Genau für solche Szenarien (Neuer Datensatz, Objekt mit allen seinen Attributen) eignet sich die Verwendung von POST-Operationen. Eine PUT-Operation hingegen eignet sich für Situationen, in denen man von einem bereits bestehenden Datensatz einzelne/wenige Eigenschaften verändert (Stimmenanzahl eines Songs verändern, PUT /playlists/{playlistid}/songs/{songid}).
 
-
-## Deployment und Testing
-Die Application wurde von uns mithilfe des Services Heroku deployed. Die URL, unter welcher unsere API erreichbar ist, ist folgende: . Zum testen der API haben wird das Programm Postman genutzt. Die von uns erstellen Test-Request, und die dazugehörigen Environments, sind hier zu finden:
-
-[Postman Tests]()
-[DEV Environment]()
-[DEPLOYED Environment]()
-
 ## Textueller Use Case
 **use case** Zuordnung eines Songs zu einer Playlist
 
@@ -50,10 +42,3 @@ Die Application wurde von uns mithilfe des Services Heroku deployed. Die URL, un
 ## Arbeitsmatrix
 Da unser Team nur noch aus 2 Mitgliedern besteht, wurden die Aufgaben auf je 50% aufgeteilt. Dabei wurde zunächst das Feedback aus dem 1. Meilenstein überarbeitet (Im Meilenstein 2 inkludiert) und anschließend die Kriterien des 2. Meilensteins angegangen.
 
-
-
-Den ganzen Monat lang haben wir daran gearbeitet, den Service in Node JS zu implementieren und die Artefakte aus Phase 1 zu verbessern (Domänmodel, Anwendungslogik, Rest-Modellierung, Externer Webserver & POC). In dieser Phase haben wir einen Service entwickelt, der den Nutzen für den Benutzer demonstriert. All dies haben wir dank der API-Integration getan. Während dieses ganzen Prozesses trafen wir uns an der Universität (Bibliothek) und während der Feiertage online. Alle Aufgaben wurden in 3 Teilnehmer (je 33% des Gesamtprojekts pro Team) aufgeteilt und jeder hat seine Aufgabe bewältigt.
-
-[package-lock.json]()
-
-[Main.js]()
