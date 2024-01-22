@@ -10,15 +10,8 @@
 4. Sollte für den gewünschten Song bereits abgestimmt worden sein, so kann der Benutzer mit seiner Wahl eine weitere Stimme hinzufügen (PUT /playlists/{playlistid}/songs/{songid}).
 5. Der DJ kann alle eingereichten Songwünsche/Stimmen einsehen und anhanddessen die Reihenfolge der abgespielten Songs bestimmen. Dabei wird vor allem gezielt auf das jeweilige Genre und Energielevel abgezielt, um eine aufeinander abgestimmte Playlist abzuspielen. Für den Fall, dass ein eingereichter Song doch nicht mehr abgespielt werden soll, besteht die Option, diesen Song aus der Playlist zu löschen (DELETE /playlists/{playlistid}/songs/{songid})   
 
-
-- Song (Kriterien: Titel, Interpret) auswählen 
-- Song ist in Partylist enthalten (Songs in der Liste anzeigen, verändern)
-- Nutzer reicht einen Song ein (Song für Playlist auswählen) !
-- Nutzer stimmt für ein/mehrere Songs ab (Stimme abgeben) !
-- Nutzer besucht Party (registriert sich) !
-- Playlist gehört zur Party (Playlist anzeigen) !
-
 ## Warum mit Post und nicht mit Put gearbeitet wurde
+Die Methode /playlists/{playlistid}/songs wurde mit POST realisiert, da sie einen neuen Song mit allen seinen Attributen in die Partyplaylist einfügt. Genau für solche Szenarien (Neuer Datensatz, Objekt mit allen seinen Attributen) eignet sich die Verwendung von POST-Operationen. Eine PUT-Operation hingegen eignet sich für Situationen, in denen man von einem bereits bestehenden Datensatz einzelne/wenige Eigenschaften verändert (Stimmanzahl eines Songs verändern, PUT /playlists/{playlistid}/songs/{songid}).
 
 
 ## Deployment und Testing
