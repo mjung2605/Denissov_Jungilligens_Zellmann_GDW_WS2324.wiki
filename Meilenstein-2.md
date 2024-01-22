@@ -1,3 +1,14 @@
+## Feedback aus Meilenstein 1
+
+## Präskriptives Domänenmodell
+![image](https://github.com/mjung2605/Denissov_Jungilligens_Zellmann_GDW_WS2324/assets/92305681/b6352edf-9470-498d-a7d0-7a14726dc82b)
+
+## Anwendungslogik beschreiben
+
+
+## Warum mit Post und nicht mit Put gearbeitet wurde
+
+
 ## Deployment und Testing
 Die Application wurde von uns mithilfe des Services Heroku deployed. Die URL, unter welcher unsere API erreichbar ist, ist folgende: . Zum testen der API haben wird das Programm Postman genutzt. Die von uns erstellen Test-Request, und die dazugehörigen Environments, sind hier zu finden:
 
