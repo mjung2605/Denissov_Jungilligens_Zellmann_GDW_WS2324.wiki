@@ -39,9 +39,11 @@ Die Application wurde von uns mithilfe des Services Heroku deployed. Die URL, un
 
 **exceptional flow** Web Service antwortet mit einem HTTP-Fehler oder gar nicht
 
-* 2a. Der gewünschte Song kann innerhalb des Web Service nicht gefunden werden 
-* 2b. Der Benutzer wird in Form einer Fehlermeldung darüber informiert
-* 3a. Sollte der gewünschte Song nicht gefunden werden, kann eine erneute Suche durchgeführt werden
+2a. Der gewünschte Song kann innerhalb des Web Service nicht gefunden werden
+ 
+2b. Der Benutzer wird in Form einer Fehlermeldung darüber informiert
+
+3a. Sollte der gewünschte Song nicht gefunden werden, kann eine erneute Suche durchgeführt werden
 
 **end** Zuordnung eines Songs zu einer Playlist
 
